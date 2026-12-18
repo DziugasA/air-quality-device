@@ -6,4 +6,5 @@
 	(lib (name "TP4056") (type "KiCad") (uri "${KIPRJMOD}/external libraries/TP4056") (options "") (descr ""))
 	(lib (name "LP2951-33DR") (type "KiCad") (uri "${KIPRJMOD}/external libraries/LP2951-33DR") (options "") (descr ""))
 	(lib (name "STM32F103C8T6") (type "KiCad") (uri "${KIPRJMOD}/external libraries/STM32F103C8T6") (options "") (descr ""))
+	(lib (name "VLF4012AT-2R2M1R5") (type "KiCad") (uri "${KIPRJMOD}/external libraries/VLF4012AT-2R2M1R5") (options "") (descr ""))
 )

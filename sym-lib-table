@@ -6,4 +6,5 @@
 	(lib (name "SGP40-D-R4") (type "KiCad") (uri "${KIPRJMOD}/external libraries/SGP40-D-R4/SGP40-D-R4.kicad_sym") (options "") (descr ""))
 	(lib (name "TP4056") (type "KiCad") (uri "${KIPRJMOD}/external libraries/TP4056/TP4056.kicad_sym") (options "") (descr ""))
 	(lib (name "STM32F103C8T6") (type "KiCad") (uri "${KIPRJMOD}/external libraries/STM32F103C8T6/STM32F103C8T6.kicad_sym") (options "") (descr ""))
+	(lib (name "VLF4012AT-2R2M1R5") (type "KiCad") (uri "${KIPRJMOD}/external libraries/VLF4012AT-2R2M1R5/VLF4012AT-2R2M1R5.kicad_sym") (options "") (descr ""))
 )
